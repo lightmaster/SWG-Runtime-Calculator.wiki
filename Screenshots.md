@@ -1,0 +1,1 @@
+[![SWG_Runtime_Calculator_screenshot.png](https://s26.postimg.org/qb4d7b0x5/SWG_Runtime_Calculator_screenshot.png)](https://postimg.org/image/51gqwgkmd/)
